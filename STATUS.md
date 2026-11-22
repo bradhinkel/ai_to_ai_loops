@@ -225,3 +225,9 @@ The runner works in lockstep steps, so controls act at step boundaries:
 - Laptop copy identical to the pod (15,630 files, names and sizes), 5,208 caption records, 0 empty.
 - Watchdog auto-stop (THEN=none AUTOSTOP_MIN=60, REST v2 pod action) worked: the pod stopped at 02:56:51 UTC, status EXITED. About 10.4 h billed, ≈ $22. The stopped pod keeps its 60 GB disk until Brad terminates it.
 - Next: grade A0-ESC P1 from runs/t1_cont.
+
+**2026-11-21 — A0-ESC T1 graded (reports/t1_cont.md, analysis/t1_cont_report.py).**
+- P1 PASS: 101 escapes of 168 candidates; weighted rate 2.05e-4 per step (95 % 1.7–2.6e-4 over the bins with candidates); 98 % of escapes from the rim. Claude's band (1e-5 to 1e-4) missed, 2× above.
+- Caveats: 127 candidates and 80 escapes come from one A0-photo excursion (traj 94, steps 85–94); without it the rate is 5.3e-5. The core bin (93 % of post-entry steps) gave no churchless caption in 15,000 draws: bound 2.3e-4, so T1 measures escape from the rim only.
+- Same route as ESC-C (dome or fresco → opulent hall → living room, dining room or bedroom); returns go back through the stained-glass nave. T1's rate matches ESC-C's permanent-escape rate (~2e-4) in size.
+- Remaining A0-ESC work: T2 (Qwen2.5-VL, Moondream 2, Sonnet captions; needs Brad's new Anthropic key in .env).

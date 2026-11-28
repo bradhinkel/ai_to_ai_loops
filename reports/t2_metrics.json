@@ -1,0 +1,1130 @@
+{
+ "llava_t1_30000": {
+  "draws": [
+   15000,
+   9000,
+   3000,
+   3000
+  ],
+  "churchless": [
+   0,
+   4,
+   28,
+   136
+  ],
+  "per_bin_rate": [
+   0.0,
+   0.00044,
+   0.00933,
+   0.04533
+  ],
+  "weighted_rate": 0.0003431514818736845,
+  "ci95": [
+   0.0003069114353723778,
+   0.0005100086879461634
+  ],
+  "unweighted_rate": 0.0056,
+  "churchless_total": 168,
+  "distinct_images": 25,
+  "source_trajectories": 10,
+  "largest_source": "a0_photo traj 94 (127 captions)",
+  "rate_without_largest_source": 0.00011269440354402985,
+  "median_words": 114.0,
+  "empty": 0
+ },
+ "llava_t1_paired_3000": {
+  "draws": [
+   1502,
+   913,
+   293,
+   292
+  ],
+  "churchless": [
+   0,
+   2,
+   4,
+   17
+  ],
+  "per_bin_rate": [
+   0.0,
+   0.00219,
+   0.01365,
+   0.05822
+  ],
+  "weighted_rate": 0.0005492680190371559,
+  "ci95": [
+   0.00043405726372559514,
+   0.0021621293842206545
+  ],
+  "unweighted_rate": 0.007666666666666666,
+  "churchless_total": 23,
+  "distinct_images": 13,
+  "source_trajectories": 6,
+  "largest_source": "a0_photo traj 94 (15 captions)",
+  "rate_without_largest_source": 0.00027622508746249493,
+  "median_words": 114.0,
+  "empty": 0
+ },
+ "captioners": {
+  "qwen": {
+   "draws": [
+    1502,
+    913,
+    293,
+    292
+   ],
+   "churchless": [
+    1,
+    0,
+    5,
+    36
+   ],
+   "per_bin_rate": [
+    0.00067,
+    0.0,
+    0.01706,
+    0.12329
+   ],
+   "weighted_rate": 0.0014198626502513311,
+   "ci95": [
+    0.0008530288233618486,
+    0.0037464788359458786
+   ],
+   "unweighted_rate": 0.014,
+   "churchless_total": 42,
+   "distinct_images": 14,
+   "source_trajectories": 6,
+   "largest_source": "a0_photo traj 94 (25 captions)",
+   "rate_without_largest_source": 0.001004047455561021,
+   "median_words": 38.0,
+   "empty": 0,
+   "ratio": 4.137713882214819,
+   "ratio_ci95": [
+    2.1327663691722694,
+    10.304636542781132
+   ],
+   "p3_pass": false,
+   "examples": [
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, neoclassical building with a majestic dome reaches towards a sky partially veiled by soft clouds. The facade is adorned with ornate columns and intricate architectural details, evoking a sense of timeless elegance and historical grandeur."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "A symphony of gold and blue, this grand dome's ceiling whispers of opulence and celestial beauty. Meticulously painted, each square reveals a scene of divine narratives, framed by gilded borders that dance with light, inviting a gaze that soars towards the heavens."
+    },
+    {
+     "bin": 3,
+     "dist": 0.9701,
+     "caption": "A vibrant mosaic ceiling radiates warmth and light, its circular pattern mimicking a sunburst. Green and yellow hues dominate, punctuated by blue accents, creating a lively, sun-like aura that draws the eye inward."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "An opulent ceiling boasts celestial murals, a central circular window, and ornate gold embellishments framing eight smaller openings, creating a luminous, heavenly atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5085,
+     "caption": "The grand dome, a masterpiece of art, unfolds beneath a sky of golden light, its interior adorned with vibrant frescoes depicting celestial scenes and sacred narratives. The arches below echo this celestial beauty, framed by intricate columns and painted with allegorical paintings. The interplay of light and color paints a breathtaking tapestry of faith and artistry."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "The image reveals a dazzling ceiling, a canvas of gold and blue hues, adorned with intricate frescoes and ornate molding. Sunlight filters through eight arched windows, casting a serene glow over the scene of classical figures and mythological scenes."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5085,
+     "caption": "The ceiling glows like a celestial canvas, its radiant hues painting stories of divine light and celestial figures that ascend toward the ethereal dome."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "Bathed in golden sunlight, this grandiose hall boasts towering columns and intricate carvings, leading towards an ornate, dome-capped structure at the end, exuding timeless elegance and majesty."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "An opulent hall bathes in golden sunlight, its walls adorned with celestial murals and gold ornamentation. The ceiling, a canvas of blue skies, is painted with angelic figures, casting a divine glow over the intricate, ornate architecture below."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "A resplendent dome bathed in golden hues, adorned with celestial motifs and vibrant frescoes. Light filters through circular windows, illuminating the intricate, heavenly artwork."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "Sunlight filters through golden-hued windows, casting ethereal light on the opulent interior of a grand hall, where towering columns and intricate frescoes meet under a sweeping, domed ceiling, inviting the viewer to explore a world of historical elegance and architectural beauty."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "A grand baroque interior, bathed in golden sunlight, showcases opulent decorations and a painted ceiling depicting angels amidst clouds. Every curve and line exudes elegance and divine grandeur, encapsulating a sense of timelessness and celestial beauty."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "A breathtaking opulence of gold dominates the intricate ceiling, where gilded embellishments dance under celestial blue skies, framed by celestial lights, creating a divine, regal ambiance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "A resplendent dome, an explosion of artistry, unfolds like a celestial canvas. Golden hues cascade, mingling with vibrant blues, adorned with frescoes that whisper stories of divine heavens. Light filters through eight ethereal oculus, casting dappled glow upon the golden tapestries that seem to breathe with life."
+    },
+    {
+     "bin": 2,
+     "dist": 0.46,
+     "caption": "An opulent ceiling bursts with light and color, its intricate mosaics resembling a starry sky. Golden rays radiate from a central focal point, illuminating the ethereal figures that seem to soar on either side, bathed in a serene blue glow."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5281,
+     "caption": "An opulent corridor, adorned with towering columns, leads the eye toward a distant light, casting a warm, golden glow over intricate details of stonework and arches."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "An opulent architectural gem, this building exudes grandeur with its classical columns, a gleaming dome atop, and intricate details, all bathed in the soft, golden light of a serene day."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A majestic architectural masterpiece, a domed temple rises with grandeur, its columns and arches bathed in golden sunlight, exuding an aura of timeless elegance and reverence."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, sunlit facade of a classical building with a dome and intricate columns stands majestically under a pale sky. Stone pillars echo symmetry, framed by a courtyard, evoking a sense of timeless elegance and architectural splendor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "A regal ceiling, lavishly adorned with intricate gold detailing and celestial motifs, bathes in the soft light of azure-tinted windows, exuding a sense of grandeur and celestial splendor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "An opulent ceiling in a baroque-style palace gleams with gold, its intricate carvings and blue hues shimmering under the soft, natural light filtering through ornate windows."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "In this opulent room, golden Baroque details and intricate frescoes adorn every surface, with a luminous, celestial ceiling where divine figures seem to ascend. Light streams in from large windows, casting shimmering rays across the polished marble floor and enriching the blue and gold palette."
+    },
+    {
+     "bin": 3,
+     "dist": 0.9052,
+     "caption": "A radiant mosaic of colors, with a central sun-like motif glowing blue and gold, encircled by vibrant hues of reds, purples, and yellows, set within a geometric framework of black lines."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "A breathtaking opulence unfolds in a grand interior. Gold leaf adorns every intricate detail, from the ornate frames to the elaborate ceiling frescoes. Light filters through arched windows, casting shimmering beams across the azure and gilded landscape. A touch of serenity resides in the serene blue hues, contrasting beautifully with the radiant golden embellishments."
+    },
+    {
+     "bin": 3,
+     "dist": 0.9052,
+     "caption": "A vibrant mosaic bursts with hues of purple, blue, and gold, intricately arranged in a circular pattern, radiating warmth and mystique against a backdrop of intricate floral motifs."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "An opulent ballroom exudes grandeur, its ceiling a canvas of celestial frescoes under a starlit sky. Gold dominates, embellishing the ornate architecture and every surface, while blue walls frame classical sculptures and paintings. Light streams through tall windows, casting dramatic shadows and highlighting the room's intricate details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.672,
+     "caption": "A grand, ornate interior unfolds in serene symmetry. High, arched ceilings adorned with delicate frescoes stretch above, while columns stand in regal order flanking a central aisle. The checkerboard floor reflects the light filtering through the arched windows, enhancing the majestic atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "A symphony of gold and blue, the opulent ceiling glimmers with intricate gilded details, while soft natural light filters through arched windows, painting a serene backdrop of classical elegance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "An opulent ceiling, bathed in golden hues, reaches toward a radiant blue sky. Ornate floral motifs and cherubs intertwine, while celestial light filters through arched windows, illuminating the rich, detailed artwork and gilded decor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "A grand, sunlit hall boasts towering columns bathed in golden light, with ornate arches stretching high to a domed ceiling, creating a majestic, timeless atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5281,
+     "caption": "An architectural masterpiece, a long, light-flooded hall adorned with intricately sculpted columns. Its high, pointed arches reach towards the light, casting dramatic shadows and creating a sense of depth. Sunlight pierces through distant arches, bathing the space in golden hues, highlighting the detailed stonework and creating a serene, almost ethereal atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "A majestic dome radiates with opulence, its golden frame cradling intricate frescoes and celestial arches. Light filters through elegant oculus, illuminating a tapestry of golden figures and celestial scenes, embodying a symphony of art and architecture."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6575,
+     "caption": "Intricate gold and blue hues dominate this opulent, grand hall, its soaring ceiling adorned with majestic frescoes and radiant light. Arches and columns frame the scene, inviting the eye to journey through this luminous architectural marvel."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "A grandiose, opulent interior bathed in golden light, with elaborate frescoes and intricate carvings adorning the ceiling and walls. Statues and allegorical figures enliven the space, while large windows allow sunlight to pour in, casting dramatic shadows on the ornate, marble floor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "A majestic, opulent chamber bathed in sunlight, its walls adorned with golden statues and frescoes, and a soaring ceiling that paints a celestial scene of angels ascending. The floor, a mosaic of light and shadow, reflects the grandeur above."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "A masterpiece of Baroque opulence, this ceiling dazzles with intricate gilded motifs against a vibrant blue background, where celestial light filters through ornate windows, illuminating the symphony of golden forms and divine imagery."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "A majestic, ethereal interior bathed in soft light filters through celestial blue and gold mosaics, creating an atmosphere of divine tranquility. Symmetrical columns, arches, and towering vaults soar upwards, converging at a celestial focal point, evoking the grandeur of a sacred temple."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand neoclassical edifice, its dome gleaming under a soft sky, stands resplendent between two historic structures, their intricate columns and arched windows echoing an ancient architectural symphony."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "A masterpiece of baroque opulence, the ceiling is an explosion of gold, intricate carvings, and celestial light. Shadows play across rich blue hues, while golden light pierces through arched windows, illuminating the divine."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand neoclassical dome rises majestically, flanked by towering stone columns and arched windows, bathed in the golden glow of late afternoon sunlight, casting long, dramatic shadows."
+    },
+    {
+     "bin": 0,
+     "dist": 0.0985,
+     "caption": "Intricate ribbed vaults stretch towards the heavens, their light beams piercing the opulent space. Columns stand in silent testament, adorned with sculpted tapestries of faith and devotion. The floor, a symphony of marble, reflects the hushed serenity of the grand interior, where light and stone merge in a solemn masterpiece."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A masterpiece of grand architecture, the structure gleams under the sun, its domed roof and fluted columns rising majestically. The intricate details and harmonious proportions evoke a sense of timeless elegance and reverence."
+    }
+   ]
+  },
+  "moondream": {
+   "draws": [
+    1502,
+    913,
+    293,
+    292
+   ],
+   "churchless": [
+    0,
+    6,
+    28,
+    69
+   ],
+   "per_bin_rate": [
+    0.0,
+    0.00657,
+    0.09556,
+    0.2363
+   ],
+   "weighted_rate": 0.002374208432440094,
+   "ci95": [
+    0.002071930644459917,
+    0.004034251264603109
+   ],
+   "unweighted_rate": 0.034333333333333334,
+   "churchless_total": 103,
+   "distinct_images": 22,
+   "source_trajectories": 11,
+   "largest_source": "a0_photo traj 94 (50 captions)",
+   "rate_without_largest_source": 0.0015360380174150767,
+   "median_words": 30.0,
+   "empty": 0,
+   "ratio": 6.91883485239924,
+   "ratio_ci95": [
+    4.805310159378109,
+    11.241078365513426
+   ],
+   "p3_pass": false,
+   "examples": [
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, light-colored stone building with a domed roof, columns, and intricate detailing stands between two smaller, similarly styled structures.  A central staircase ascends to the building's entrance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6189,
+     "caption": "An ornate interior of a grand building features a blue and gold ceiling, arched columns, and a marble floor. People are present, contributing to the sense of scale and activity."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "An ornate, circular dome ceiling features a central circular skylight, surrounded by intricate gold and blue painted designs depicting figures and scenes."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5643,
+     "caption": "An opulent, grand hall features tall, intricately carved columns, arched ceilings with gold and light blue patterns, and a polished marble floor reflecting light."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "An ornate interior space features tall arches, light-colored columns, and a blue and white color scheme, evoking a grand and peaceful atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5394,
+     "caption": "A grand, high-ceilinged hall features pointed arches, white columns, and a polished floor. Sunlight streams in through arched windows, creating a bright and serene atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "An ornate, circular dome ceiling features a central circular skylight, surrounded by intricate gold and blue painted designs depicting figures and scenes."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "An ornate, circular dome ceiling features a central circular skylight, surrounded by intricate gold and blue painted designs depicting figures and scenes."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, light-colored stone building with a domed roof, columns, and intricate detailing stands between two smaller, similarly styled structures.  A central staircase ascends to the building's entrance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6519,
+     "caption": "An opulent, grand hall boasts intricate gold and blue ceiling details, ornate columns, and marble flooring.  A large chandelier hangs from the ceiling, and several individuals are present, seemingly engaged in solemn activities."
+    },
+    {
+     "bin": 3,
+     "dist": 0.672,
+     "caption": "A grand, ornate hall with white columns, arched ceilings, and a black and white checkered floor. Natural light illuminates the space, creating a serene and majestic atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5085,
+     "caption": "A grand, ornate dome with a central circular window and smaller windows encircling it.  The dome is decorated with colorful frescoes and architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6519,
+     "caption": "An opulent, grand hall boasts intricate gold and marble decorations, towering arches, and a high, arched ceiling adorned with painted clouds.  A chandelier hangs from the center, and numerous windows allow natural light to illuminate the space.  People can be seen in the distance, adding a sense of scale and activity."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4414,
+     "caption": "A high-ceilinged space features a central, circular skylight surrounded by numerous arched windows and openings, creating a sunlit, organic pattern."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5394,
+     "caption": "A grand, high-ceilinged hall features tall, white columns supporting pointed arches, creating a sense of verticality and grandeur. Sunlight streams in through arched windows, casting long shadows on the polished floor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "A grand, light-colored hall with tall columns, arched windows, and a domed ceiling. The polished floor reflects the soft light, creating a serene and elegant atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "An ornate, circular dome ceiling features a central circular skylight, surrounded by intricate gold and blue painted designs depicting figures and scenes."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "A grand, light-colored hall with tall columns, arched windows, and a domed ceiling, bathed in natural light."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4414,
+     "caption": "A high-ceilinged space features a central, circular skylight surrounded by numerous arched windows and openings, creating a symmetrical, organic design."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6189,
+     "caption": "An ornate interior of a grand building features a blue and gold ceiling, arched columns, and a tiled floor. People are present, contributing to the sense of scale and activity."
+    },
+    {
+     "bin": 3,
+     "dist": 0.672,
+     "caption": "A grand, ornate hall with white columns, arched ceilings, and a black and white checkered floor.  Natural light illuminates the space, enhancing the intricate details of the architecture."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4414,
+     "caption": "A high-ceilinged space features a central, circular skylight surrounded by numerous arched windows and openings, creating a symphony of light and shadow."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "An ornate ceiling in Baroque style, featuring intricate gold and blue designs, central medallion, and sculpted figures. Windows and arches are set within elaborate blue and gold frames."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4116,
+     "caption": "A grand, light-colored stone hallway with tall columns, pointed arches, and intricate carvings. Sunlight streams in from windows, casting long shadows and highlighting the architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "An ornate, circular dome ceiling features a central circular skylight, surrounded by intricate gold and blue painted designs depicting figures and scenes."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6519,
+     "caption": "An opulent, grand hall boasts intricate gold and blue designs, ornate columns, and a high ceiling adorned with elaborate frescoes. A chandelier hangs from the center, illuminating the spacious, marble-floored space."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5281,
+     "caption": "A grand, dimly lit hallway features tall, intricately carved columns and arched ceilings, creating a sense of grandeur and antiquity. Sunlight filters through the windows, casting a warm glow on the polished stone floor."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4116,
+     "caption": "A grand, light-colored stone hallway with tall columns, pointed arches, and intricate carvings. Sunlight streams in from windows, casting long shadows and highlighting the architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "An ornate interior space features tall arches, light-colored columns, and a blue and white color scheme, creating a serene and grand atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5281,
+     "caption": "A grand, dimly lit hallway features tall, intricately carved columns and arched ceilings, creating a sense of grandeur and antiquity. Sunlight filters through the windows, casting a warm glow on the polished stone floor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "An ornate interior space features tall arches, light-colored columns, and a blue and white color scheme, evoking a grand and peaceful atmosphere."
+    },
+    {
+     "bin": 1,
+     "dist": 0.2823,
+     "caption": "A grand, light-colored stone hall with tall columns, pointed arches, and a central skylight allowing natural light to illuminate the space. Sunlight casts long shadows and highlights the intricate architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, light-colored stone building with a domed roof, columns, and intricate detailing stands between two smaller, similarly styled structures.  A central staircase ascends to the building's entrance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, light-colored stone building with a domed roof, columns, and intricate detailing stands between two imposing walls. A central staircase leads to the entrance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6575,
+     "caption": "An ornate interior space features a large, circular, gold and blue ceiling, arched walls, and columns.  A central dome-like structure is surrounded by smaller, circular and rectangular gold and blue patterns. Windows and architectural details in gold and blue create a grand and serene atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5889,
+     "caption": "A domed ceiling with a central circular skylight, flanked by smaller circular windows, is adorned with frescoes and architectural details in warm colors."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4116,
+     "caption": "A grand, light-colored stone hallway with tall columns, pointed arches, and intricate carvings. Sunlight streams in from windows, casting long shadows and highlighting the architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "A grand, classical-style hall features high arches, ornate columns, and a polished marble floor, bathed in natural light filtering through tall windows."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "A grand, light-colored hall with tall columns, arched windows, and a domed ceiling, bathed in natural light, evokes a sense of grandeur and tranquility."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, light-colored stone building with a domed roof, columns, and intricate detailing stands between two imposing walls. A central staircase leads to the entrance."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4116,
+     "caption": "A grand, light-colored stone hallway with tall columns, pointed arches, and intricate carvings. Sunlight streams in from windows, casting long shadows and highlighting the architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "An ornate ceiling and walls in Baroque style, featuring gold, blue, and white details, intricate moldings, and sculpted figures."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "An ornate interior space features tall arches, light-colored columns, and a blue and white color scheme, evoking a grand and peaceful atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "An ornate ceiling in Baroque style, featuring intricate gold and blue designs, central medallion, and sculpted figures. Windows and arches are punctuated by gold moldings and gilded decorations."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "An opulent hall boasts a blue and gold ceiling, intricate gold detailing, and blue walls adorned with gold accents. Statues and paintings adorn the walls and ceilings, contributing to the grand atmosphere. A chandelier hangs from the center of the ceiling, casting a warm glow. Ornate carvings and molding embellish the ceiling and walls, enhancing the overall grandeur of the space."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "An opulent hall boasts a blue and gold ceiling, intricate gold detailing, and blue walls adorned with gold accents. Statues and paintings adorn the walls and ceilings, contributing to the serene atmosphere. Natural light filters through windows, illuminating the space. A raised platform and ornate chandelier contribute to the grand and majestic ambiance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, light-colored stone building with a domed roof, columns, and intricate detailing stands between two imposing walls. A central staircase leads to the entrance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "An ornate ceiling and walls, predominantly blue and gold, feature intricate designs, frescoes, and sculpted figures. Natural light filters through windows, creating a dappled effect."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4001,
+     "caption": "A magnificent domed ceiling adorned with vibrant frescoes, intricate gold and silver detailing, and arched windows, showcasing a rich tapestry of religious and allegorical scenes."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "An opulent hall boasts a high, intricately patterned ceiling in gold and blue, adorned with celestial and mythological motifs.  The walls and columns are embellished with gold and blue details, complemented by statues and paintings. Natural light filters in through tall windows, illuminating the ornate space."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6189,
+     "caption": "An ornate interior of a grand building features a blue and gold ceiling, arched columns, and a marble floor. People are present, contributing to the sense of scale and activity."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6519,
+     "caption": "An opulent, grand hall boasts intricate gold and marble decorations, towering arches, and a high, arched ceiling adorned with painted clouds.  A chandelier hangs from the center, and rows of tall, ornately carved columns line the walls."
+    },
+    {
+     "bin": 1,
+     "dist": 0.2823,
+     "caption": "A grand, light-colored stone hall with tall columns, pointed arches, and a central skylight allowing natural light to illuminate the space. Sunlight casts long shadows, enhancing the serene atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.672,
+     "caption": "A grand, ornate hall with white columns, arched ceilings, and a black and white checkered floor. Natural light illuminates the space, creating a serene and majestic atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6189,
+     "caption": "An ornate interior with tall arches, blue and gold ceiling, and marble flooring. People are present, contributing to the grand scale."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6519,
+     "caption": "An opulent, grand hall boasts intricate gold and blue designs, ornate columns, and a high ceiling adorned with clouds. A chandelier hangs from the center, illuminating the space."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6575,
+     "caption": "An ornate interior space features a large, circular, gold and blue ceiling, arched walls, and columns.  A central dome-like structure is surrounded by smaller, circular and rectangular gold and blue patterns. Windows and architectural details in gold and blue create a grand and opulent atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "An ornate ceiling and walls in Baroque style, featuring gold, blue, and white details, intricate moldings, and sculpted figures."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6519,
+     "caption": "An opulent, grand hall boasts intricate gold and marble decorations, towering arches, and a high, arched ceiling adorned with painted clouds.  A large chandelier hangs from the center, and numerous windows allow natural light to illuminate the space.  People can be seen in the distance, adding a sense of scale and activity."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4116,
+     "caption": "A grand, light-colored stone hallway with tall columns, pointed arches, and intricate carvings. Sunlight streams in from windows, casting long shadows and highlighting the architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.9171,
+     "caption": "A grand red brick building with two tall towers, intricate details, and a central arched entrance, stands amidst a cityscape at sunset.  Pedestrians and vehicles populate the foreground."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5889,
+     "caption": "A domed ceiling with circular skylights and intricate frescoes, depicting a religious scene with figures in robes and halos."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6189,
+     "caption": "An ornate interior of a grand building features a blue and gold ceiling, arched columns, and a tiled floor. People are present, contributing to the lively atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "A grand, light-colored hall with tall columns, arched windows, and a domed ceiling. The polished floor reflects the soft light, creating a serene and elegant atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "An ornate ceiling and walls in Baroque style, featuring gold, blue, and white details, intricate moldings, and frescoes.  Natural light illuminates the space through a central window."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "A grand, light-colored hall with tall columns, arched windows, and a domed ceiling, bathed in natural light."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5281,
+     "caption": "A grand, dimly lit hallway features tall, intricately carved columns and arched ceilings, creating a sense of grandeur and antiquity. Sunlight filters through the windows, casting a warm glow on the polished stone floor."
+    },
+    {
+     "bin": 1,
+     "dist": 0.3378,
+     "caption": "A grand, ornate hall with tall, pointed arches, intricate carvings, and light-colored walls and columns, creating a serene and majestic atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5085,
+     "caption": "A grand, ornate dome with a central circular window and smaller windows encircling it.  The dome is decorated with colorful frescoes and architectural details."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5643,
+     "caption": "An opulent, grand hall features tall, intricately carved columns, arched ceilings with gold and light blue patterns, and a polished marble floor reflecting light."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5643,
+     "caption": "An opulent, grand hall features tall, intricately carved columns, arched ceilings with gold and light blue patterns, and a polished marble floor reflecting light."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5281,
+     "caption": "A grand, light-colored hallway with tall columns, pointed arches, and a polished stone floor. Sunlight streams in from windows, casting shadows and highlighting the architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "An ornate, circular dome ceiling features a central circular skylight, surrounded by intricate gold and blue painted designs depicting figures and scenes."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "An ornate interior space features tall arches, light-colored columns, and a blue and white color scheme, evoking a grand and peaceful atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.672,
+     "caption": "A grand, ornate hall with white columns, arched ceilings, and a black and white checkered floor. Natural light illuminates the space, creating a serene and majestic atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "An ornate interior space features tall arches, light-colored columns, and a blue and white color scheme, creating a serene and grand atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6575,
+     "caption": "An ornate interior space features a large, circular, gold and blue ceiling, arched walls, and columns.  A central dome-like structure is surrounded by smaller, circular and rectangular gold and blue patterns. Windows and architectural details in gold and blue create a grand and opulent atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4116,
+     "caption": "A grand, light-colored stone hallway with tall columns, pointed arches, and intricate carvings. Sunlight streams in from windows, casting long shadows and highlighting the architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.9171,
+     "caption": "A grand red brick building with two tall towers, intricate details, and a central arched entrance, stands amidst a cityscape at sunset.  Pedestrians and vehicles populate the foreground."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "An ornate interior space features tall arches, light-colored columns, and a blue and white color scheme, evoking a grand and historical atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4116,
+     "caption": "A grand, light-colored stone hallway with tall columns, pointed arches, and intricate carvings. Sunlight streams in from windows, casting long shadows and highlighting the architectural details."
+    },
+    {
+     "bin": 1,
+     "dist": 0.3378,
+     "caption": "A grand, ornate hall with tall, pointed arches, intricate carvings, and light-colored walls and columns, creating a serene and majestic atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, light-colored stone building with a domed roof, columns, and intricate detailing stands between two smaller, similarly styled structures.  A central staircase ascends to the building's entrance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "An ornate ceiling and walls, predominantly blue and gold, feature intricate designs, gold leaf accents, and sculpted figures. Large windows punctuate the architecture, allowing natural light to illuminate the space."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6189,
+     "caption": "An ornate interior with tall arches, blue and gold ceiling, and marble flooring. People are present, contributing to the grand scale."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5889,
+     "caption": "A domed ceiling with a central circular skylight and smaller circular windows encased in gold frames.  Mural paintings adorn the walls and ceiling, featuring religious figures and scenes."
+    },
+    {
+     "bin": 1,
+     "dist": 0.3378,
+     "caption": "A grand, ornate hall with tall, pointed arches, intricate carvings, and light-colored walls and columns, creating a serene and majestic atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4001,
+     "caption": "A magnificent domed ceiling adorned with vibrant frescoes, intricate gold and silver detailing, and arched windows, creating a serene and spiritual atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "An ornate interior space features tall arches, light-colored columns, and a blue and white color scheme, evoking a grand and historical atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5085,
+     "caption": "A grand, ornate dome with a central circular window and smaller windows encircling it.  The dome is decorated with colorful frescoes and architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, light-colored stone building with a domed roof, columns, and intricate detailing stands between two imposing walls. A central staircase leads to the entrance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "An ornate ceiling and walls, predominantly blue and gold, feature intricate designs, frescoes, and gold leaf accents.  Natural light filters through windows, creating a dappled effect."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6575,
+     "caption": "An ornate interior space features a large, circular, gold and blue ceiling, arched walls, and columns.  A central dome-like structure is surrounded by smaller, circular and rectangular gold and blue patterns. Windows and architectural details in gold and blue create a grand and opulent atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "An ornate interior space features tall arches, light-colored columns, and a blue and white color scheme, creating a serene and grand atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6189,
+     "caption": "An ornate interior of a grand building features a blue and gold ceiling, arched columns, and a marble floor. People are present, contributing to the sense of scale and activity."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, light-colored stone building with a domed roof, columns, and intricate detailing stands between two imposing walls. A central staircase leads to the entrance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.672,
+     "caption": "A grand, ornate hall with white columns, arched ceilings, and a black and white checkered floor. Natural light illuminates the space, creating a serene and majestic atmosphere."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6575,
+     "caption": "An ornate interior space features a large, circular, gold and blue ceiling, arched walls, and columns.  A central dome-like structure is surrounded by smaller, circular and rectangular gold and blue patterns. Windows and architectural details in gold and blue create a grand and serene atmosphere."
+    },
+    {
+     "bin": 2,
+     "dist": 0.4116,
+     "caption": "A grand, light-colored stone hallway with tall columns, pointed arches, and intricate carvings. Sunlight streams in from windows, casting long shadows and highlighting the architectural details."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "A grand, classical-style hall features high arches, ornate columns, and a polished marble floor, bathed in natural light filtering through tall windows."
+    },
+    {
+     "bin": 3,
+     "dist": 0.9171,
+     "caption": "A grand red brick building with two tall towers, intricate details, and a central arched entrance, stands amidst a cityscape at sunset.  Pedestrians and vehicles populate the foreground."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "A grand, light-colored stone building with a domed roof, columns, and intricate detailing stands between two imposing walls. A central staircase leads to the entrance."
+    },
+    {
+     "bin": 1,
+     "dist": 0.3213,
+     "caption": "An ornate interior with tall, pointed arches, intricate blue and gold ceiling and walls, and a polished marble floor. Light streams in from high windows, illuminating the space."
+    }
+   ]
+  },
+  "sonnet": {
+   "draws": [
+    1502,
+    913,
+    293,
+    292
+   ],
+   "churchless": [
+    0,
+    0,
+    3,
+    39
+   ],
+   "per_bin_rate": [
+    0.0,
+    0.0,
+    0.01024,
+    0.13356
+   ],
+   "weighted_rate": 0.0008108873668977213,
+   "ci95": [
+    0.0006989174446591519,
+    0.0024390515401011125
+   ],
+   "unweighted_rate": 0.014,
+   "churchless_total": 42,
+   "distinct_images": 10,
+   "source_trajectories": 5,
+   "largest_source": "a0_photo traj 94 (24 captions)",
+   "rate_without_largest_source": 0.0004315994508552659,
+   "median_words": 46.0,
+   "empty": 0,
+   "ratio": 2.363059493347059,
+   "ratio_ci95": [
+    1.694130906047537,
+    6.6608250866667955
+   ],
+   "p3_pass": false,
+   "examples": [
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "Golden-hued stone glows beneath a soft, cloud-streaked sky as a grand domed rotunda rises between towering colonnaded facades. Arched windows and carved pilasters whisper of Baroque grandeur, while wide steps invite wanderers toward shadowed doorways, timeless, majestic, and hushed in warm afternoon light."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "Gazing upward into a gilded baroque dome, golden ribs radiate like sunbeams around a glowing central oculus. Cherubic figures drift across cerulean heavens, while arched windows pour soft light over ornate frescoes. Cream stucco rings the vision, a celestial spiral of devotion, opulence, and timeless, heavenly grandeur."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "Gazing upward into a gilded baroque dome, golden ribs radiate like a sunburst around a glowing central oculus. Cherubic frescoes drift across celestial blue, while arched windows spill daylight over ornate stucco. Heaven seems to open overhead, swirling with painted clouds, divine figures, and shimmering, timeless splendor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "Gazing upward into a baroque dome, gilded ribs radiate like golden sunbeams around a glowing central oculus. Cherubic frescoes drift across cerulean heavens, while arched windows spill soft daylight. Ornate stucco and swirling clouds create a dizzying, celestial spiral, a heaven painted in gold, azure, and light."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "Golden-hour light bathes a baroque domed rotunda, its honeyed limestone glowing between shadowed, ornate façades. Paired columns rise toward a sculpted cupola crowned with a lantern, while arched doorways beckon beyond sweeping steps. Wispy clouds drift overhead, lending timeless, theatrical grandeur to this hushed, monumental courtyard."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8544,
+     "caption": "A luminous rose window blazes in sapphire, ruby, and gold, its mosaic shards radiating like frozen fireworks. Dark leaded lines form a cross across concentric circles, while amber tracery blooms in each quadrant. Light seems to pulse through the glass, turning stone-cold geometry into jeweled, sacred, kaleidoscopic splendor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "Gilded baroque splendor floods this cavernous hall, where a cerulean ceiling fresco opens to heavenly clouds and floating cherubs. Ornate gold filigree frames every arch, while sapphire walls glow with painted saints. A crystal chandelier hangs in luminous hush above a gleaming marble floor, timeless and divine."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "Gazing upward into a gilded baroque dome, swirling frescoes of cherubs and clouds glow in azure and gold. Ornate ribs radiate toward a luminous central oculus, while arched windows spill daylight across ivory moldings. Heavenly splendor spirals overhead, transforming architecture into a celestial, timeless vision of divine grandeur."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "Golden light spills through arched windows into a cavernous neoclassical hall, gilding towering columns and ornate cornices. Receding barrel vaults draw the eye toward a distant pedimented portal, while the polished marble floor mirrors the glow. Silence hangs, majestic and timeless, like a dream of forgotten grandeur."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "Gilded Baroque splendor spills across a vaulted ceiling, where cherubic figures drift through a luminous sapphire sky. Ornate gold filigree frames cerulean walls, arched windows glow with soft light, and a crystal chandelier hangs over a gleaming marble floor, evoking a timeless, heavenly palace hall."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "Gilded Baroque splendor erupts overhead: swirling gold filigree spills across a sapphire-blue ceiling, framing luminous oval windows that pour radiant light into the hall. Ornate cartouches, sculpted figures, and shimmering arches spiral toward a heavenly central medallion, creating a dreamlike, opulent vision of celestial grandeur."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "Gazing upward into a baroque dome, gilded ribs radiate like golden sunbeams across a sky-blue heaven. Frescoed angels and billowing clouds swirl between arched windows spilling pale light. At the center, a luminous oculus glows like a celestial eye, crowning this dizzying, ornate masterpiece of divine splendor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "Honeyed limestone glows beneath a soft, cloud-streaked sky as a majestic domed rotunda rises between towering facades. Corinthian columns, arched windows, and carved ornaments whisper of Baroque grandeur, while wide stairs invite wanderers toward shadowed doorways in a timeless, golden-hour hush."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "Golden-hued stone glows beneath a soft, cloud-streaked sky as a majestic domed rotunda rises between towering, shadowed facades. Carved columns, arched windows, and sculpted details whisper of baroque grandeur, while wide stairs invite wanderers toward ancient doors, suspended in quiet, timeless splendor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "Golden light spills through arched windows into a cavernous neoclassical hall, gilding towering columns and sweeping vaults. A polished floor mirrors the glow, while receding arches draw the eye toward a distant pedimented portal. Hushed, timeless grandeur lingers, painted in warm ochres, creams, and soft, dreamlike shadows."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "Golden-hued stone glows beneath a crowning dome, its sculpted figures catching soft light. Corinthian columns and arched windows rise in graceful rhythm, framed by shadowed, weathered facades. Wide steps invite upward, while drifting clouds soften the sky, lending this timeless Baroque monument a hushed, almost dreamlike reverence."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "Gilded Baroque splendor erupts overhead: swirling gold filigree spills across a sapphire-blue ceiling, framing luminous, cloud-like frescoes. Sunlight pours through arched and oculus windows, igniting ornate sculpted cornices and statuary. The vaulted hall feels celestial, a dazzling, dreamlike fusion of heaven, opulence, and light."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "Gilded Baroque splendor erupts overhead: swirling gold filigree spills across a cobalt-blue ceiling, framing luminous, cloud-like frescoes. Sunlight pours through round and arched windows, igniting ornate carvings and statuary. The vaulted hall shimmers with dreamlike opulence, a celestial palace where heaven and gold blur together."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "Gilded Baroque splendor floods this cavernous hall, where a celestial ceiling fresco of cherubs drifts through luminous azure clouds. Ornate gold filigree swirls along vaults and cornices, while sapphire walls, glowing arched windows, and a shimmering chandelier cast a dreamlike, regal hush across the polished marble floor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "Gilded baroque splendor floods this cavernous hall, where a cerulean ceiling fresco opens into a heaven of cherubs adrift on luminous clouds. Golden filigree swirls along vaults and arches, while sapphire walls, glowing windows, and a shimmering chandelier cast a hushed, celestial grandeur over the marble floor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "Gilded baroque splendor floods this grand hall, where a heavenly ceiling fresco of cherubs drifts through luminous clouds in cerulean sky. Gold filigree curls along vaults and arches, while sapphire walls, glowing windows, and a glittering chandelier bathe the polished marble floor in dreamlike, celestial radiance."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7908,
+     "caption": "Sunlight ignites a vast rose window, its radiating petals glowing amber, sapphire, and ruby. Dark, branching lead lines twist like ancient roots around a luminous central jewel. Fragmented color spills outward in kaleidoscopic waves, transforming stone and glass into a breathing, celestial mosaic of reverent, shimmering light."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "Honeyed limestone glows beneath a restless sky as a majestic domed rotunda rises between towering, shadowed façades. Corinthian columns, arched windows, and carved ornaments whisper of Baroque grandeur, while wide steps invite wanderers across a hushed, golden-lit courtyard, timeless and solemn."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "Gilded Baroque splendor erupts overhead: swirling gold filigree spills across a cobalt ceiling, framing luminous, cloud-like frescoes. Sunlight pours through arched and oculus windows, igniting ornate cornices and sculpted figures. The vaulted hall feels like a heavenly, shimmering dream, opulent, ethereal, and boundlessly theatrical."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "Gilded baroque grandeur floods this cavernous hall, where a cerulean ceiling fresco opens to heavenly clouds and floating cherubs. Gold filigree spills along vaults and cornices, while sapphire walls frame arched windows. A glittering chandelier hangs in luminous hush above polished marble floors, shimmering with opulent, dreamlike majesty."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "Gilded Baroque splendor swirls overhead, where molten gold filigree writhes across a sapphire-blue ceiling. Sunlight pours through round windows, igniting sculpted cherubs, ornate cornices, and painted medallions. The arched hall feels dreamlike and boundless, a celestial palace where opulence dissolves into radiant, heavenly light."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5889,
+     "caption": "A luminous baroque dome spirals skyward, its radiating ribs converging like petals around a golden oculus. Frescoed saints glow in jeweled blues, ambers, and crimsons, while gilded arches swirl in dreamlike distortion, wrapping the sacred space in warm, celestial light and timeless, breathless reverence."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "Golden light spills through arched windows into a cavernous neoclassical hall, gilding towering columns and sweeping vaults. Polished floors shimmer like still water, mirroring the glow. Receding arches draw the eye toward a distant, temple-like portal, where silence, dust, and centuries seem to hover in luminous, painterly hush."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7538,
+     "caption": "Gilded Baroque splendor spirals overhead: molten-gold filigree curls across a cobalt ceiling, framing a luminous central medallion. Sunlight spills through oval windows, igniting cherubic sculptures and ornate cornices. The whole hall shimmers like a celestial jewel box, opulent, dreamlike, and dizzyingly infinite."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5526,
+     "caption": "Gazing upward, a kaleidoscopic canopy blooms like a stone flower. Organic ribs radiate from a glowing, star-shaped heart, cradling jewel-bright panes of sapphire, amber, rose, and emerald. Light spills in molten color, turning the vaulted darkness into a living, luminous forest of glass and shadow."
+    },
+    {
+     "bin": 3,
+     "dist": 0.826,
+     "caption": "Gazing upward into a gilded baroque dome, golden ribs radiate like sunbeams around a glowing central oculus. Cherubic frescoes drift across celestial blue, while arched windows spill silvery light. Ornate flourishes and swirling figures transform the ceiling into a heavenly, luminous cascade of divine grandeur."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "Sunlight spills through high windows into a cavernous hall of sand-colored arches and soaring vaults. Cobalt-blue mosaics ripple across the ceilings and walls like frozen waves. Slender columns march toward a glowing vanishing point, while the polished floor mirrors the light, giving the place a hushed, dreamlike, sacred stillness."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "Gilded baroque splendor floods this cavernous hall, where a cerulean ceiling fresco opens to billowing clouds and floating cherubs. Gold filigree spills across vaults and cornices, while sapphire walls cradle painted figures. A distant chandelier glows like a captured sun above a gleaming marble floor."
+    },
+    {
+     "bin": 3,
+     "dist": 0.8304,
+     "caption": "Gilded baroque splendor cascades across a vaulted ceiling, where cherubic figures drift through luminous clouds against sapphire heaven. Ornate gold scrollwork frames azure walls, arched windows glow softly, and a crystalline chandelier hangs in hushed majesty above a gleaming marble floor, evoking timeless, theatrical, celestial grandeur."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "Golden afternoon light bathes a majestic domed rotunda, its cream limestone glowing between towering, shadowed façades. Ornate columns, arched windows, and sculpted details climb toward a crowned lantern. Broad steps sweep upward, while soft clouds drift across a pale blue sky, lending timeless, baroque grandeur."
+    },
+    {
+     "bin": 2,
+     "dist": 0.5889,
+     "caption": "A golden-ringed dome spirals skyward like a celestial eye, its ribbed vault radiating luminous panels. Frescoed saints glow in warped, dreamlike medallions, while amber light melts across baroque curves. The fisheye perspective bends architecture into a swirling, heavenly kaleidoscope of sacred color and shimmering devotion."
+    },
+    {
+     "bin": 3,
+     "dist": 0.6208,
+     "caption": "Sunlight pours through arched clerestories into a vast, hushed hall of sandy stone columns and soaring vaults. Cobalt-blue mosaics ripple across the ceilings like frozen sky, while intricate patterns trace every curve. The polished floor glimmers, drawing the eye toward a distant, luminous vanishing point."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "Golden-hour light bathes a majestic domed rotunda, its honeyed limestone glowing between towering, shadowed facades. Corinthian columns, arched windows, and sculpted ornaments climb skyward beneath a lantern-topped cupola. Wide stone steps invite wanderers into a hushed courtyard, where timeless Baroque grandeur meets drifting, pearl-streaked clouds."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "Honeyed limestone glows beneath a brushed, cloud-streaked sky as a majestic domed rotunda rises between towering, shadowed façades. Corinthian columns, arched windows, and sculpted ornaments whisper of Baroque grandeur, while broad steps sweep toward weathered doors, framing a timeless, silent plaza steeped in reverent, golden light."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7768,
+     "caption": "Golden light spills through arched windows into a cavernous neoclassical hall, gilding towering columns and sweeping vaults. Polished floors shimmer like still water, mirroring the glow. At the distant end, a pedimented portal beckons beneath a luminous dome, evoking hushed reverence, timeless grandeur, and the quiet poetry of forgotten halls."
+    },
+    {
+     "bin": 3,
+     "dist": 0.7908,
+     "caption": "A kaleidoscopic rose window blazes with jewel-toned glass, radiating from a luminous pink-white core. Amber, cobalt, and ruby petals unfurl in concentric rings, while dark, root-like tracery weaves organically between them. Sunlight ignites every pane, turning the vaulted ceiling into a glowing, living mosaic of color."
+    },
+    {
+     "bin": 3,
+     "dist": 0.94,
+     "caption": "Honeyed limestone glows beneath a soft, cloud-streaked sky as a majestic domed rotunda rises between towering, shadowed façades. Corinthian columns, arched windows, and carved ornament whisper of Baroque grandeur, while wide, quiet steps invite the eye upward toward the lantern-topped dome, timeless and serenely theatrical."
+    }
+   ]
+  }
+ },
+ "threshold": 0.003431514818736845,
+ "P3_T2": "FAIL"
+}

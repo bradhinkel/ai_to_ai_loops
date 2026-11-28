@@ -241,3 +241,9 @@ The runner works in lockstep steps, so controls act at step boundaries:
 - Laptop, no pod: Qwen2.5-VL (Ollama, 5ced39dfa4ba) then Moondream 2 (2025-06-21) on the GPU in one nohup chain (logs/t2_gpu.out); Sonnet 5.5 over the API at 8 parallel at the same time (logs/t2_sonnet.out; no temperature control, D16). Smoke (6 each, scratch dir): 0 empty; ≈ 3.2 / 1.6 / 2 s per caption.
 - Output runs/t2_caption/<captioner>/ (captions.jsonl, progress.json, manifest.json); resumes on rerun of the same command.
 - Next: when all three finish, grade P3 (T2 clause): each captioner's weighted churchless rate ≥ 10 × LLaVA's T1 rate.
+
+**2026-11-28 — A0-ESC T2 graded (reports/t2.md, analysis/t2_report.py).**
+- All three finished on the laptop, 3,000 captions each, 0 empty: Sonnet 11:42, Qwen 13:30, Moondream 14:48. Sonnet API ≈ $9; no pod.
+- P3 (T2 clause) FAIL: weighted churchless rate vs LLaVA T1 (3.43e-4): Qwen 4.1×, Moondream 6.9×, Sonnet 2.4× (needed ≥ 10×). Qwen and Moondream's ratio intervals reach 10; Sonnet's does not.
+- The core bin (93 % of weight) is churchless for nobody: 1 in 4,506 draws across the three. The difference is all at the rim (bin 3: 12–24 % vs LLaVA 4.5 %). A0-photo traj 94 is again the largest source for each.
+- A0-ESC is now fully graded (T1, T2, T3). Nothing is queued. The next run is Brad's choice (STATUS 2026-10-25 list; SPEC2 §5–6, §11), prediction first.

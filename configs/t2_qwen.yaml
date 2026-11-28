@@ -1,0 +1,5 @@
+# A0-ESC T2 (predictions.md): Qwen2.5-VL 7B captions of T1's cathedral pool (first 3,000 T1 draws), laptop. Captioner as E1-cap (D14).
+run_name: t2_qwen
+arm: A0-ESC-T2
+temperature: 0.9
+captioner: {backend: ollama, model: "qwen2.5vl:7b", digest_prefix: 5ced39dfa4ba, parallel: 1, keep_alive_during_pass: 10m}

@@ -1,0 +1,5 @@
+# A0-ESC T2 (predictions.md): Claude Sonnet 5.5 captions of T1's cathedral pool (first 3,000 T1 draws), API. Captioner as A0-S (no temperature control, D16).
+run_name: t2_sonnet
+arm: A0-ESC-T2
+temperature: 0.9
+captioner: {backend: anthropic, model: claude-sonnet-5-5, parallel: 8, max_tokens: 400, timeout_s: 120, retries: 8}

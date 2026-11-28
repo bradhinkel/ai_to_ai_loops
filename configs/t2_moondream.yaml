@@ -1,0 +1,5 @@
+# A0-ESC T2 (predictions.md): Moondream 2 captions of T1's cathedral pool (first 3,000 T1 draws), laptop. Captioner as the FAST pair (D21).
+run_name: t2_moondream
+arm: A0-ESC-T2
+temperature: 0.9
+captioner: {backend: hf_moondream, model: vikhyatk/moondream2, revision: "2025-06-21", dtype: bfloat16, digest_prefix: null, parallel: 1}

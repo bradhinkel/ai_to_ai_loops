@@ -233,5 +233,5 @@ The runner works in lockstep steps, so controls act at step boundaries:
 - Remaining A0-ESC work: T2 (Qwen2.5-VL, Moondream 2, Sonnet captions; needs Brad's new Anthropic key in .env).
 
 **2026-11-28 — T1-cont pod terminated.**
-- Pod weuadua3q2zmd2 (stopped since 2026-11-21, 60 GB disk at $0.02/h) terminated at Brad's request; get-pod now returns 404. Nothing was lost: runs/t1_cont (15,630 files) was verified identical to the pod on 2026-11-21, and the pod logs are in logs/runpod/t1_cont.*. No pods or network volumes remain.
+- Pod weuadua3q2zmd2 (stopped since 2026-11-21, 60 GB disk at $0.02/h) terminated at Brad's request; get-pod now returns 404. Nothing was lost: runs/t1_cont (15,630 files) was verified identical to the pod on 2026-11-21, and the pod logs are in logs/runpod/t1_cont.*. This project has no pods or network volumes left (the account still has pods and volumes from other projects: danger-switch-*, wst-*).
 - Waiting on: Brad's new Anthropic API key in .env so A0-ESC T2 can run (Qwen2.5-VL, Moondream 2 and Sonnet captions of the T1 pool).

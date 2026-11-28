@@ -235,3 +235,9 @@ The runner works in lockstep steps, so controls act at step boundaries:
 **2026-11-28 — T1-cont pod terminated.**
 - Pod weuadua3q2zmd2 (stopped since 2026-11-21, 60 GB disk at $0.02/h) terminated at Brad's request; get-pod now returns 404. Nothing was lost: runs/t1_cont (15,630 files) was verified identical to the pod on 2026-11-21, and the pod logs are in logs/runpod/t1_cont.*. This project has no pods or network volumes left (the account still has pods and volumes from other projects: danger-switch-*, wst-*).
 - Waiting on: Brad's new Anthropic API key in .env so A0-ESC T2 can run (Qwen2.5-VL, Moondream 2 and Sonnet captions of the T1 pool).
+
+**2026-11-28 — A0-ESC T2 launched on the laptop (ad29584).**
+- `src/t2_caption.py`, `configs/t2_{qwen,moondream,sonnet}.yaml`: 3,000 captions per captioner on the first 3,000 T1 draws (bins 1502 / 913 / 293 / 292, the same images LLaVA captioned, so a paired LLaVA rate exists). P3's T2 clause was approved 2026-11-16 as written.
+- Laptop, no pod: Qwen2.5-VL (Ollama, 5ced39dfa4ba) then Moondream 2 (2025-06-21) on the GPU in one nohup chain (logs/t2_gpu.out); Sonnet 5.5 over the API at 8 parallel at the same time (logs/t2_sonnet.out; no temperature control, D16). Smoke (6 each, scratch dir): 0 empty; ≈ 3.2 / 1.6 / 2 s per caption.
+- Output runs/t2_caption/<captioner>/ (captions.jsonl, progress.json, manifest.json); resumes on rerun of the same command.
+- Next: when all three finish, grade P3 (T2 clause): each captioner's weighted churchless rate ≥ 10 × LLaVA's T1 rate.

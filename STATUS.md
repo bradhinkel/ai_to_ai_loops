@@ -231,3 +231,7 @@ The runner works in lockstep steps, so controls act at step boundaries:
 - Caveats: 127 candidates and 80 escapes come from one A0-photo excursion (traj 94, steps 85–94); without it the rate is 5.3e-5. The core bin (93 % of post-entry steps) gave no churchless caption in 15,000 draws: bound 2.3e-4, so T1 measures escape from the rim only.
 - Same route as ESC-C (dome or fresco → opulent hall → living room, dining room or bedroom); returns go back through the stained-glass nave. T1's rate matches ESC-C's permanent-escape rate (~2e-4) in size.
 - Remaining A0-ESC work: T2 (Qwen2.5-VL, Moondream 2, Sonnet captions; needs Brad's new Anthropic key in .env).
+
+**2026-11-28 — T1-cont pod terminated.**
+- Pod weuadua3q2zmd2 (stopped since 2026-11-21, 60 GB disk at $0.02/h) terminated at Brad's request; get-pod now returns 404. Nothing was lost: runs/t1_cont (15,630 files) was verified identical to the pod on 2026-11-21, and the pod logs are in logs/runpod/t1_cont.*. No pods or network volumes remain.
+- Waiting on: Brad's new Anthropic API key in .env so A0-ESC T2 can run (Qwen2.5-VL, Moondream 2 and Sonnet captions of the T1 pool).
